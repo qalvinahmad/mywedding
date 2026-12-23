@@ -3,7 +3,7 @@
 # MyWedding
 
 A wedding planner for the couple: guests, budget, vendors, tasks and the wedding day in one place.
-Built with Flutter and Supabase. The interface is in Indonesian.
+Built with Flutter and Supabase. The interface is in English, with Indonesian selectable.
 
 <img src="promo.gif" width="320" alt="MyWedding walkthrough">
 
